@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEM Challenge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">🚀 STEM FUTURE</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About STEM</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="pathway.html">Pathway</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<section class="hero page-hero">
+    <div class="hero-content">
+        <p class="tagline">CHALLENGE YOUR MIND</p>
+        <h1>STEM <span>Quiz</span></h1>
+        <p class="hero-text">
+            Test your knowledge, challenge yourself and discover
+            how much you know about Science, Technology,
+            Engineering and Mathematics.
+        </p>
+    </div>
+</section>
+
+<section class="section quiz-section">
+    <div class="section-heading">
+        <p class="small-title">TEST YOUR KNOWLEDGE</p>
+        <h2>STEM <span>Challenge</span></h2>
+        <p>Are you ready to think like an innovator?</p>
+    </div>
+
+    <div class="quiz-box">
+        <h3 id="question"></h3>
+
+        <div class="quiz-options" id="options"></div>
+
+        <p id="quiz-result"></p>
+
+        <button class="next-btn" onclick="nextQuestion()">
+            Next Question ➜
+        </button>
+    </div>
+</section>
+
+<section class="motivation">
+    <h2>KEEP LEARNING. KEEP EXPLORING. KEEP INNOVATING!</h2>
+    <p>Every challenge is an opportunity to grow.</p>
+</section>
+
+<footer>
+    <div class="footer-logo">🚀 STEM FUTURE</div>
+    <p>Believe in your potential.</p>
+    <p class="copyright">© 2026 STEM Pathway</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
